@@ -15,7 +15,7 @@ A high-performance medical image classification system using VGG16 transfer lear
   - [🚀 Setup \& Installation](#-setup--installation)
     - [Prerequisites](#prerequisites)
     - [1. Clone the Repository](#1-clone-the-repository)
-    - [2. Assemble and Unzip the Model](#2-assemble-and-unzip-the-model)
+    - [2. Unzip the Trained Model](#2-unzip-the-trained-model)
     - [3. Install Dependencies](#3-install-dependencies)
   - [💻 Usage: Classifying Images](#-usage-classifying-images)
   - [📁 Dataset Information](#-dataset-information)
@@ -87,13 +87,23 @@ git clone https://github.com/BSSE23029/VGG16-Transfer-Learning.git
 cd VGG16-Transfer-Learning
 ```
 
-### 2. Assemble and Unzip the Model
-The trained model is provided as a multi-part zip file to meet GitHub's size limits. Combine and extract it with the following command:
+### 2. Unzip the Trained Model
+The trained model is a multi-part archive due to its size. Follow the instructions for your operating system.
 
-```bash
-zip -s 0 model/model.zip --out model.zip && unzip model.zip -d model/
-```
-This will create a `best_head_model_float16_129mb.keras` file inside the `model/` directory.
+-   **On Windows**: Ensure all parts (`model.zip`, `model.z01`, etc.) are in the `model/` directory. Right-click the `model.zip` file and extract it using a tool like **7-Zip** or **WinRAR**.
+
+-   **On macOS / Linux (Command-Line)**:
+    1.  Install `p7zip` if you don't have it. With [Homebrew](https://brew.sh/):
+        ```bash
+        brew install p7zip
+        ```
+    2.  Run the extraction command from the project root directory:
+        ```bash
+        7z x model/model.zip -omodel/
+        ```
+    Alternatively, a graphical tool like **The Unarchiver** on macOS should also work.
+
+After extraction, a `best_head_model_float16_129mb.keras` file will be created inside the `model/` directory.
 
 ### 3. Install Dependencies
 It is highly recommended to use a virtual environment.
