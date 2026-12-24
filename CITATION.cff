@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+type: software
+title: "VGG16 Transfer Learning for Tuberculosis Detection"
+abstract: "A VGG16 transfer learning classifier that sorts chest X-rays into healthy, sick (not TB) or tuberculosis. For research and learning only; not a medical device."
+authors:
+  - given-names: Muhammad
+    family-names: Mukarram
+    affiliation: "Information Technology University, Lahore"
+    orcid: "https://orcid.org/0009-0004-1955-8458"
+  - given-names: Muhammad
+    family-names: Adil
+    affiliation: "Information Technology University, Lahore"
+  - given-names: Uzair
+    family-names: Abdullah
+    affiliation: "Information Technology University, Lahore"
+version: "1.0.0"
+date-released: "2026-12-24"
+license: GPL-3.0-only
+repository-code: "https://github.com/BSSE23029/VGG16-Transfer-Learning"
+keywords:
+  - "tuberculosis"
+  - "chest X-ray"
+  - "transfer learning"
+  - "VGG16"
+  - "medical image classification"
+preferred-citation:
+  type: conference-paper
+  title: "An Experimental Study for Tuberculosis Classification Using Efficient VGG16 Transfer Learning Pipeline"
+  authors:
+    - given-names: Muhammad
+      family-names: Mukarram
+      orcid: "https://orcid.org/0009-0004-1955-8458"
+    - given-names: Muhammad
+      family-names: Adil
+    - given-names: Uzair
+      family-names: Abdullah
+    - given-names: Muhammad
+      family-names: Asif
+  collection-title: "2025 6th International Conference on Innovative Computing (ICIC)"
+  year: 2025
+  doi: "10.1109/ICIC68258.2025.11413008"
