@@ -57,6 +57,8 @@ Adil Shahzad, Mukarram Raza and Uzair Abdullah, supervised by [Dr. Muhammad Asif
 
 The sample X-rays in `input/` come from the [TBX11K dataset](https://mmcheng.net/tb/) by Yun Liu, Yu-Huan Wu, Yunfeng Ban, Huifang Wang and Ming-Ming Cheng, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The GPL license below covers the code, not these images.
 
+The published paper is on the [research page](https://razadev.pages.dev/research/) of Mukarram Raza, software engineer.
+
 ## License
 
 [GPL-3.0](LICENSE)
