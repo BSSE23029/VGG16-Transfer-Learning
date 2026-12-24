@@ -14,7 +14,7 @@ authors:
   - given-names: Uzair
     family-names: Abdullah
     affiliation: "Information Technology University, Lahore"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-24"
 license: GPL-3.0-only
 repository-code: "https://github.com/BSSE23029/VGG16-Transfer-Learning"
