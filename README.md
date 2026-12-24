@@ -3,6 +3,8 @@
   <img src=".github/banner-light.svg" alt="TB classifier: reads a chest X-ray as healthy, sick or TB" width="100%">
 </picture></h1>
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25599671.svg)](https://doi.org/10.5281/zenodo.25599671)
+
 **Sorts chest X-rays into healthy, sick (not TB) or tuberculosis,** using a VGG16 network pre-trained on ImageNet and a small classifier trained on the public TBX11K dataset.
 
 > For research and learning only. It is not a medical device and must not be used for diagnosis.
